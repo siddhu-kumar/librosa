@@ -1,0 +1,10 @@
+/src/app.py
+/src/config.py
+/src/requirements.txt
+/venv/
+/src/assets/
+
+.env
+/src/__pycache__/
+
+.gitignore
