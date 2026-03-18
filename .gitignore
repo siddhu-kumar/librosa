@@ -7,4 +7,5 @@
 .env
 /src/__pycache__/
 
-.gitignore
+
+src/assets/
